@@ -24,7 +24,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 /* Page-wide grain overlay */
 .grain-overlay {
   position: fixed; inset: 0;
-  background: url('assets/scratch-overlay.webp') center/cover;
+  background: url('../img/scratch-overlay.webp') center/cover;
   opacity: 0.06;
   mix-blend-mode: screen;
   pointer-events: none;
@@ -248,7 +248,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .hero::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/grunge-texture.jpg') center/cover;
+  background: url('../img/grunge-texture.jpg') center/cover;
   opacity: 0.18;
   mix-blend-mode: overlay;
   pointer-events: none;
@@ -481,7 +481,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .about-card-img::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/scratch-overlay.webp') center/cover;
+  background: url('../img/scratch-overlay.webp') center/cover;
   opacity: 0.18;
   mix-blend-mode: screen;
   pointer-events: none;
@@ -536,7 +536,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .member-card::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/scratch-overlay.webp') center/cover;
+  background: url('../img/scratch-overlay.webp') center/cover;
   opacity: 0; mix-blend-mode: screen; pointer-events: none;
   transition: opacity 320ms var(--jk-ease);
 }
@@ -618,7 +618,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .tour-featured::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/grunge-texture.jpg') center/cover;
+  background: url('../img/grunge-texture.jpg') center/cover;
   opacity: 0.14;
   mix-blend-mode: overlay;
   pointer-events: none;
@@ -1070,7 +1070,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .contact-form::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/grunge-texture.jpg') center/cover;
+  background: url('../img/grunge-texture.jpg') center/cover;
   opacity: 0.06; mix-blend-mode: overlay; pointer-events: none;
 }
 .field {
@@ -1154,7 +1154,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .footer::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/grunge-texture.jpg') center/cover;
+  background: url('../img/grunge-texture.jpg') center/cover;
   opacity: 0.08; mix-blend-mode: overlay; pointer-events: none;
 }
 .footer-logo {
@@ -1290,7 +1290,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 }
 .cta::before {
   content: ""; position: absolute; inset: 0;
-  background: url('assets/grunge-texture.jpg') center/cover;
+  background: url('../img/grunge-texture.jpg') center/cover;
   opacity: 0.12; mix-blend-mode: overlay; pointer-events: none;
 }
 .cta-inner { position: relative; max-width: 720px; margin: 0 auto; }

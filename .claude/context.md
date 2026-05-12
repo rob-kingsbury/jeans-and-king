@@ -1,9 +1,9 @@
 ---
 project: jeans-and-king
-session: 1
+session: 2
 last_updated: 2026-05-12
-phase: "Phase 0 — scaffold"
-continue_with: "Convert React design prototype in _design-package/ to PHP includes; wire up Google Sheets tour-dates sync."
+phase: "Phase 1 — visual + interactivity port complete"
+continue_with: "Wire contact form endpoint. Set up Google service account for real tour data."
 blockers: "Domain jeansandking.com not yet purchased. Google service account not yet created."
 
 tech:
@@ -23,31 +23,31 @@ commands:
 
 ## What exists
 
-- `_design-package/` — React-via-CDN design prototype from designer (index.html + components/*.jsx + styles.css + assets/). Reference only, gitignored.
-- `Jeans & King.zip` — original delivery, gitignored.
-- `.claude/` scaffold with secrets/PII blockers.
-- Project scaffold: `index.php`, `includes/`, `css/`, `js/`, `img/`, `data/`, `lib/`, `bin/`.
-- Tour-dates pipeline: `data/tour-dates.json` (cache) ← `bin/sync-tour-dates.php` (Sheets API) ← cron or manual.
+- All PHP section includes ported from React: `includes/nav.php`, `hero.php`, `about.php`, `band.php`, `tour-section.php`, `watch.php`, `epk.php`, `contact.php`, `footer.php`, `ticket-modal.php`.
+- `css/site.css` + `css/colors_and_type.css` — full design system, asset paths corrected.
+- `js/site.js` — complete interactivity: scroll reveals, scroll-spy, accordion, ticket modal, watch switcher, contact success state.
+- Tour-dates pipeline: `data/tour-dates.json` (seeded sample data) ← `bin/sync-tour-dates.php` ← Google Sheets (service account not yet created).
 
 ## What is decided
 
 - Stack: plain HTML/CSS/JS + PHP. No build step.
-- Tour data: private Google Sheet → service account → JSON cache committed to repo (or refreshed via cron on WHC).
+- Tour data: private Google Sheet → service account → JSON cache (refreshed via cron on WHC or manually).
 - Google API auth: hand-rolled JWT in PHP (`lib/google-jwt.php`) — no Composer dependency.
-- Repo: GitHub (public OK per user; PII blocker hook is the safety net).
+- Contact form: needs endpoint (Formspree or `mail()` handler). Not yet wired.
 - Branding context: rebrand of former "Stompers" project at `c:/xampp/htdocs/stompers-redesign/`.
 
 ## What is pending
 
-- Convert React components in `_design-package/components/` to PHP includes in `includes/`.
-- Port `_design-package/styles.css` + `colors_and_type.css` to `css/site.css`.
-- Move design assets from `_design-package/assets/` to `img/`.
-- Create Google Cloud project, service account, share sheet with service account email.
-- Populate `data/tour-dates.json` schema and seed real data.
-- Purchase jeansandking.com and configure WHC DNS.
-- Create GitHub repo (`gh repo create`).
+- Contact form endpoint (Formspree or PHP mailer).
+- Google Cloud project + service account; real tour data in sheet.
+- Watch section: YouTube embed swap on click (currently image-only placeholder).
+- EPK PDF download (no PDF exists yet).
+- Purchase jeansandking.com; configure WHC DNS; deploy via SFTP.
 
 ## Recent sessions
+
+### Session 2 (2026-05-12): Visual port + full interactivity
+Ported all React components to PHP includes with correct CSS class names. Fixed CSS asset paths. Implemented full interactivity spec in `js/site.js` (scroll reveals, accordion, ticket modal, scroll-spy, hamburger, contact form).
 
 ### Session 0 (2026-05-12): Project scaffold
 Extracted design package, created project structure (PHP includes, tour-dates pipeline plumbing, config.example), wrote README + setup docs. Initialized .claude/ scaffold.

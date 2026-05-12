@@ -18,6 +18,7 @@
     <?php include __DIR__ . '/includes/contact.php'; ?>
   </main>
   <?php include __DIR__ . '/includes/footer.php'; ?>
+  <?php include __DIR__ . '/includes/ticket-modal.php'; ?>
 
   <script src="js/site.js" defer></script>
 </body>
