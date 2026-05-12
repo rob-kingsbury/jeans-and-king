@@ -1,0 +1,30 @@
+# Design reference (kept locally, not in repo)
+_design-package/
+
+# Scroll analysis output (analysis artifacts, not source)
+scroll-analysis-output/
+
+# Original delivery archives
+*.zip
+
+# Local config + secrets
+config.php
+lib/service-account.json
+.env
+.env.*
+!.env.example
+
+# Build / vendor
+vendor/
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.vscode/
+.idea/
+
+# Cache (optional — uncomment if you want sheet data refreshed only on server, not committed)
+# data/tour-dates.json

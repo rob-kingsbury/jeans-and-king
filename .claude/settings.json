@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\xampp\\htdocs\\jeans-and-king\\.claude\\context.md)",
+      "Edit(c:\\xampp\\htdocs\\jeans-and-king\\.claude\\context.md)",
+      "Write(c:\\xampp\\htdocs\\jeans-and-king\\.claude\\context.md)",
+      "Read(c:\\xampp\\htdocs\\jeans-and-king\\HANDOFF.md)",
+      "Edit(c:\\xampp\\htdocs\\jeans-and-king\\HANDOFF.md)",
+      "Write(c:\\xampp\\htdocs\\jeans-and-king\\HANDOFF.md)",
+      "Read(c:\\xampp\\htdocs\\jeans-and-king\\CLAUDE.md)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/secrets-blocker.cjs"
+          },
+          {
+            "type": "command",
+            "command": "node .claude/hooks/pii-blocker.cjs"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "updated": "2026-05-12T00:00:00Z",
+  "source": "seed (sample data from design prototype)",
+  "shows": [
+    {
+      "date": "2026-03-14",
+      "day": "14",
+      "month": "March",
+      "month_short": "Mar",
+      "year": "2026",
+      "venue": "The Rainbow Bistro",
+      "loc": "Ottawa, ON",
+      "doors": "Doors 9 PM",
+      "age": "19+",
+      "cover": "$15 at door",
+      "note": "Album-release party. Special guests TBA.",
+      "tickets_url": "",
+      "map_url": ""
+    },
+    {
+      "date": "2026-03-28",
+      "day": "28",
+      "month": "March",
+      "month_short": "Mar",
+      "year": "2026",
+      "venue": "The Whisky Bar",
+      "loc": "Kingston, ON",
+      "doors": "Doors 8 PM",
+      "age": "19+",
+      "cover": "$20 advance",
+      "note": "Two sets, 60 minutes each. Bar closes at 2.",
+      "tickets_url": "",
+      "map_url": ""
+    },
+    {
+      "date": "2026-04-11",
+      "day": "11",
+      "month": "April",
+      "month_short": "Apr",
+      "year": "2026",
+      "venue": "Live on Elgin",
+      "loc": "Ottawa, ON",
+      "doors": "Doors 9 PM",
+      "age": "19+",
+      "cover": "$15 door",
+      "note": "Late set with The Hotwax Riders opening.",
+      "tickets_url": "",
+      "map_url": ""
+    }
+  ]
+}
